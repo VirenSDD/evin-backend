@@ -1,6 +1,5 @@
 require "test_helper"
 
-# specs/student-management/spec.md — Requirement: Student statistics
 module Api
   module V1
     module StudentManagement
@@ -49,7 +48,6 @@ module Api
           record_sesion(@teacher_token, alumno, fecha: "2026-03-05")
           record_sesion(@teacher_token, alumno, fecha: "2026-03-06")
 
-          # Two days after the last session: the streak counts back from it, not from today.
           travel_to Time.zone.local(2026, 3, 8, 12) do
             get_estadisticas(@teacher_token, alumno)
           end
@@ -69,8 +67,6 @@ module Api
 
         test "Student statistics: Improving trend" do
           alumno = create_alumno(@teacher_token, nombre: "Getting Better")
-          # Recorded from worst to best, with session dates in the opposite order:
-          # the trend follows the recording order, not the session date.
           start = Time.zone.local(2026, 3, 10, 12)
           sesiones = [ [ 1, "2026-03-09" ], [ 1, "2026-03-08" ], [ 4, "2026-03-07" ], [ 4, "2026-03-06" ] ]
           sesiones.each_with_index do |(aciertos, fecha), i|

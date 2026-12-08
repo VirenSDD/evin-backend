@@ -1,6 +1,5 @@
 require "test_helper"
 
-# specs/authentication/spec.md — Requirement: Password reset
 module Api
   module V1
     module Authentication
@@ -44,7 +43,6 @@ module Api
 
         private
 
-        # Requests a recovery email, delivers it and reads the token from its link.
         def request_recovery_token(email)
           perform_enqueued_jobs do
             post "/api/v1/password/forgot", params: { email: email }, as: :json

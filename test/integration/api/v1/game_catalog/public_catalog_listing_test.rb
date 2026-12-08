@@ -1,6 +1,5 @@
 require "test_helper"
 
-# specs/game-catalog/spec.md — Requirement: Public catalog listing
 module Api
   module V1
     module GameCatalog

@@ -1,6 +1,3 @@
-# The game catalog, which the API cannot create. Ids are explicit because
-# tests assert them as literal values.
-
 encuentra_las_parejas:
   id: 1
   nombre: Encuentra las parejas

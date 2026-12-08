@@ -1,6 +1,5 @@
 require "test_helper"
 
-# specs/game-sessions/spec.md — Requirement: List game sessions
 module Api
   module V1
     module GameSessions
