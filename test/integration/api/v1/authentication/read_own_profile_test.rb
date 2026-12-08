@@ -1,6 +1,5 @@
 require "test_helper"
 
-# specs/authentication/spec.md — Requirement: Read own profile
 module Api
   module V1
     module Authentication

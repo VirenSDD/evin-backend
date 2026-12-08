@@ -1,6 +1,5 @@
 require "test_helper"
 
-# specs/user-management/spec.md — Requirement: Account listing
 module Api
   module V1
     module UserManagement

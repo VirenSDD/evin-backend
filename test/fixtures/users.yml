@@ -1,8 +1,3 @@
-# One account per role that the public sign-up cannot create, plus a family
-# member. Every other account is created through the API inside each test.
-# All of them use the password in ActionDispatch::IntegrationTest::PASSWORD.
-# Ids are explicit because tests assert them as literal values.
-
 tecnico:
   id: 1
   nombre: Test Administrator

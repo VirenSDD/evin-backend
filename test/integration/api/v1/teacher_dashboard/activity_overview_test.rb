@@ -1,6 +1,5 @@
 require "test_helper"
 
-# specs/teacher-dashboard/spec.md — Requirement: Activity overview
 module Api
   module V1
     module TeacherDashboard

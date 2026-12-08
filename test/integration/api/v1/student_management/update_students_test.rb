@@ -1,6 +1,5 @@
 require "test_helper"
 
-# specs/student-management/spec.md — Requirement: Update students
 module Api
   module V1
     module StudentManagement
